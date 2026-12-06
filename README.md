@@ -32,7 +32,7 @@ A small text-to-sound-effects model that fits in a single 1.7 GB file.
 
 ## Download
 
-Get `whiplash-1-flash-q8_0.gguf` from the [release page](https://github.com/isaiahagi/whiplash/releases/tag/whiplash-1-flash).
+Get `whiplash-1-flash-q8_0.gguf` from the [release page](https://github.com/isaiahagi/whiplash/releases/tag/whiplash-1-flash), or from [`models/`](models/) with Git LFS (`git lfs pull`). Downloading it means you accept the [model terms](licenses/MODEL-TERMS.md).
 
 Check that the file arrived intact (PowerShell):
 
